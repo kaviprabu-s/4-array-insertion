@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "Array_Insertion 1",
+      "setup": "",
+      "run": "javac Array_Insertion.java && java Array_Insertion",
+      "input": "5 1 2 3 4 5 3 6",
+      "output": "ARRAY OPERATION\r\nEnter the length of the Array\r\nEnter 5 element(s) to insert\r\nEnter the position where you want to insert:\r\nEnter the element to be inserted\r\nAfter Inserting\r\nLength of the array:6\r\narr[0]=1\r\narr[1]=2\r\narr[2]=6\r\narr[3]=3\r\narr[4]=4\r\narr[5]=5\r\n",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
